@@ -1,0 +1,20 @@
+.App {
+  font-family: sans-serif;
+  text-align: center;
+}
+.heading-container {
+  display: flex;
+  cursor: pointer;
+}
+
+.heading {
+  padding: 5px;
+  border: 1px solid;
+}
+
+.tab-body {
+  display: flex;
+  padding: 5px;
+  border: 1px solid;
+  height: 200px;
+}
